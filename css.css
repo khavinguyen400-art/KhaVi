@@ -1,0 +1,1581 @@
+/* ==================== Reset & Base Styles ==================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #00CED1;
+    background-color: #000;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ==================== Navigation Bar ==================== */
+header {
+    background-color: #000;
+    color: #00CED1;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 5px rgba(0, 206, 209, 0.3);
+    border-bottom: 2px solid #00CED1;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-menu a {
+    color: #00CED1;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+    color: #ffffff;
+    text-shadow: 0 0 10px #00CED1;
+}
+
+/* ==================== Hero Section ==================== */
+.hero {
+    background: linear-gradient(135deg, #000 0%, #1a1a1a 100%);
+    color: #00CED1;
+    padding: 100px 0;
+    text-align: center;
+    border-bottom: 2px solid #00CED1;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 0.5rem;
+    animation: fadeInDown 1s ease;
+}
+
+.hero h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    font-weight: 300;
+}
+
+.hero .tagline {
+    font-size: 1.2rem;
+    margin-top: 1rem;
+    opacity: 0.9;
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==================== About Section ==================== */
+.about {
+    padding: 80px 0;
+    background-color: #000;
+}
+
+.about h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    text-align: center;
+    color: #00CED1;
+}
+
+.about p {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    line-height: 1.8;
+    color: #00CED1;
+}
+
+.about-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.about-info {
+    margin-bottom: 3rem;
+}
+
+.about-info p {
+    font-size: 1.1rem;
+}
+
+.personal-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.info-item {
+    background-color: #1a1a1a;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid #00CED1;
+    text-align: left;
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #00CED1;
+}
+
+.info-item strong {
+    color: #00CED1;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.info-item a {
+    color: #00CED1;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.info-item a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+    text-shadow: 0 0 10px #00CED1;
+}
+
+/* ==================== CV Section ==================== */
+.cv {
+    padding: 80px 0;
+    background-color: #1a1a1a;
+}
+
+.cv h2 {
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    text-align: center;
+    color: #00CED1;
+}
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.skill-item {
+    background-color: #000;
+    padding: 2rem;
+    border-radius: 8px;
+    border: 2px solid #00CED1;
+    box-shadow: 0 0 15px rgba(0, 206, 209, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    color: #00CED1;
+}
+
+.skill-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px rgba(0, 206, 209, 0.6);
+    border-color: #ffffff;
+}
+
+.skill-item h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #00CED1;
+}
+
+.skill-item ul {
+    list-style: none;
+}
+
+.skill-item li {
+    padding: 0.5rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.skill-item li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #00CED1;
+    font-weight: bold;
+}
+
+/* ==================== Social Section ==================== */
+.social {
+    padding: 80px 0;
+    background-color: #000;
+}
+
+.social .container {
+    text-align: center;
+}
+
+.social h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #00CED1;
+}
+
+.social > .container > p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    color: #00CED1;
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.social-link {
+    display: inline-block;
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border: 2px solid #00CED1;
+    color: #00CED1;
+    background-color: transparent;
+}
+
+.social-link:hover {
+    background-color: #00CED1;
+    color: #000;
+    box-shadow: 0 0 20px rgba(0, 206, 209, 0.5);
+}
+
+.social-link.facebook {
+    color: #00CED1;
+    border-color: #00CED1;
+    background-color: transparent;
+}
+
+.social-link.facebook:hover {
+    background-color: #00CED1;
+    color: #000;
+}
+
+.social-link.twitter {
+    color: #00CED1;
+    border-color: #00CED1;
+    background-color: transparent;
+}
+
+.social-link.twitter:hover {
+    background-color: #00CED1;
+    color: #000;
+}
+
+.social-link.linkedin {
+    color: #00CED1;
+    border-color: #00CED1;
+    background-color: transparent;
+}
+
+.social-link.linkedin:hover {
+    background-color: #00CED1;
+    color: #000;
+}
+
+.social-link.github {
+    color: #00CED1;
+    border-color: #00CED1;
+    background-color: transparent;
+}
+
+.social-link.github:hover {
+    background-color: #00CED1;
+    color: #000;
+}
+
+.social-link.email {
+    color: #00CED1;
+    border-color: #00CED1;
+    background-color: transparent;
+}
+
+.social-link.email:hover {
+    background-color: #00CED1;
+    color: #000;
+}
+
+.social-link.steam {
+    color: #00CED1;
+    border-color: #00CED1;
+    background-color: transparent;
+}
+
+.social-link.steam:hover {
+    background-color: #00CED1;
+    color: #000;
+}
+
+.social-link.discord {
+    color: #00CED1;
+    border-color: #00CED1;
+    background-color: transparent;
+}
+
+.social-link.discord:hover {
+    background-color: #00CED1;
+    color: #000;
+}
+
+/* ==================== Buttons ==================== */
+.btn {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.btn-primary {
+    color: #000;
+    background-color: #00CED1;
+    border: 2px solid #00CED1;
+}
+
+.btn-primary:hover {
+    background-color: transparent;
+    color: #00CED1;
+    box-shadow: 0 0 20px rgba(0, 206, 209, 0.5);
+}
+
+.btn-secondary {
+    color: #00CED1;
+    background-color: transparent;
+    border: 2px solid #00CED1;
+}
+
+.btn-secondary:hover {
+    background-color: #00CED1;
+    color: #000;
+    box-shadow: 0 0 20px rgba(0, 206, 209, 0.5);
+}
+
+/* ==================== Page Title Section ==================== */
+.page-title {
+    background: linear-gradient(135deg, #1a1a1a 0%, #000 100%);
+    padding: 60px 0;
+    text-align: center;
+    border-bottom: 2px solid #00CED1;
+}
+
+.page-title h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    color: #00CED1;
+}
+
+.page-title p {
+    font-size: 1.1rem;
+    color: #00CED1;
+    opacity: 0.8;
+}
+
+/* ==================== Hero Buttons ==================== */
+.hero-buttons {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+}
+
+/* ==================== Quick Info Section ==================== */
+.quick-info {
+    padding: 80px 0;
+    background-color: #1a1a1a;
+}
+
+.quick-info h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    text-align: center;
+    color: #00CED1;
+}
+
+.quick-info p {
+    text-align: center;
+    margin-bottom: 3rem;
+    font-size: 1.1rem;
+    color: #00CED1;
+}
+
+.info-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.info-card {
+    background-color: #000;
+    border: 2px solid #00CED1;
+    padding: 2rem;
+    border-radius: 8px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.info-card:hover {
+    box-shadow: 0 0 20px rgba(0, 206, 209, 0.4);
+    transform: translateY(-5px);
+}
+
+.info-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    color: #00CED1;
+}
+
+.info-card p {
+    color: #00CED1;
+    opacity: 0.9;
+}
+
+/* ==================== CTA Section ==================== */
+.cta {
+    padding: 80px 0;
+    background: linear-gradient(135deg, #000 0%, #1a1a1a 100%);
+    text-align: center;
+    border-top: 2px solid #00CED1;
+    border-bottom: 2px solid #00CED1;
+}
+
+.cta h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #00CED1;
+}
+
+.cta p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    color: #00CED1;
+}
+
+/* ==================== About - Text Content ==================== */
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 4rem;
+}
+
+.about-text h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: #00CED1;
+}
+
+.about-text p {
+    margin-bottom: 1.5rem;
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+.personal-info h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: #00CED1;
+}
+
+/* ==================== Timeline ==================== */
+.timeline {
+    margin-top: 4rem;
+    padding-top: 2rem;
+    border-top: 2px solid #00CED1;
+}
+
+.timeline h2 {
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    text-align: center;
+    color: #00CED1;
+}
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 2rem;
+    margin-bottom: 2rem;
+    padding-left: 2rem;
+    border-left: 3px solid #00CED1;
+}
+
+.timeline-date {
+    font-weight: bold;
+    color: #00CED1;
+    font-size: 1.2rem;
+}
+
+.timeline-content h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+    color: #00CED1;
+}
+
+.timeline-content p {
+    color: #00CED1;
+    opacity: 0.9;
+}
+
+/* ==================== Contact Section ==================== */
+.contact {
+    padding: 80px 0;
+    background-color: #1a1a1a;
+}
+
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+
+.contact-info h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #00CED1;
+}
+
+.contact-item {
+    margin-bottom: 2rem;
+}
+
+.contact-item h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+    color: #00CED1;
+}
+
+.contact-item a {
+    color: #00CED1;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.contact-item a:hover {
+    text-decoration: underline;
+    text-shadow: 0 0 10px #00CED1;
+}
+
+.contact-item p {
+    color: #00CED1;
+    font-size: 1.05rem;
+}
+
+.contact-form-section h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #00CED1;
+}
+
+/* ==================== Contact Form ==================== */
+.contact-form {
+    background-color: #000;
+    padding: 2rem;
+    border-radius: 8px;
+    border: 2px solid #00CED1;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #00CED1;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    background-color: #1a1a1a;
+    color: #00CED1;
+    border: 1px solid #00CED1;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #00CED1;
+    opacity: 0.6;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 206, 209, 0.5);
+}
+
+.form-note {
+    margin-top: 1rem;
+    color: #00CED1;
+    opacity: 0.8;
+    font-size: 0.9rem;
+}
+
+.response-info {
+    background-color: #000;
+    border: 2px solid #00CED1;
+    padding: 2rem;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.response-info h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #00CED1;
+}
+
+.response-info p {
+    color: #00CED1;
+    opacity: 0.9;
+}
+
+/* ==================== Projects Section ==================== */
+.projects {
+    padding: 80px 0;
+    background-color: #000;
+}
+
+.projects-intro {
+    text-align: center;
+    margin-bottom: 3rem;
+    font-size: 1.1rem;
+}
+
+.projects-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.project-card {
+    background-color: #1a1a1a;
+    border: 2px solid #00CED1;
+    padding: 2rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px rgba(0, 206, 209, 0.5);
+}
+
+.project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    margin-bottom: 1.5rem;
+    gap: 1rem;
+}
+
+.project-header h3 {
+    font-size: 1.3rem;
+    color: #00CED1;
+    flex: 1;
+}
+
+.project-status {
+    background-color: #00CED1;
+    color: #000;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.project-description {
+    color: #00CED1;
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.tech-tag {
+    background-color: #000;
+    border: 1px solid #00CED1;
+    color: #00CED1;
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    font-size: 0.85rem;
+}
+
+/* ==================== Future Projects ==================== */
+.future-projects {
+    margin-top: 4rem;
+    padding-top: 2rem;
+    border-top: 2px solid #00CED1;
+}
+
+.future-projects h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 3rem;
+    color: #00CED1;
+}
+
+.plans-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.plan-item {
+    background-color: #1a1a1a;
+    border: 2px solid #00CED1;
+    padding: 2rem;
+    border-radius: 8px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.plan-item:hover {
+    box-shadow: 0 0 20px rgba(0, 206, 209, 0.4);
+}
+
+.plan-item h3 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: #00CED1;
+}
+
+.plan-item p {
+    color: #00CED1;
+    opacity: 0.9;
+}
+
+/* ==================== Proficiency Bars ==================== */
+.proficiency {
+    margin-top: 4rem;
+    padding-top: 2rem;
+    border-top: 2px solid #00CED1;
+}
+
+.proficiency h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 3rem;
+    color: #00CED1;
+}
+
+.proficiency-item {
+    display: grid;
+    grid-template-columns: 150px 1fr 60px;
+    gap: 1.5rem;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.skill-name {
+    color: #00CED1;
+    font-weight: 600;
+}
+
+.progress-bar {
+    background-color: #1a1a1a;
+    border: 1px solid #00CED1;
+    height: 25px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress {
+    background: linear-gradient(90deg, #00CED1 0%, #00FFFF 100%);
+    height: 100%;
+    transition: width 0.5s ease;
+}
+
+.level {
+    color: #00CED1;
+    font-weight: 600;
+    text-align: right;
+}
+
+/* ==================== CV Download ==================== */
+.cv-download {
+    margin-top: 4rem;
+    padding: 2rem;
+    background-color: #1a1a1a;
+    border: 2px solid #00CED1;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.cv-download h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #00CED1;
+}
+
+.cv-download p {
+    color: #00CED1;
+    margin-bottom: 1.5rem;
+}
+
+/* ==================== Game Profile Pages ==================== */
+.game-profile {
+    padding: 80px 0;
+    background-color: #000;
+}
+
+.profile-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #1a1a1a;
+    border: 2px solid #00CED1;
+    border-radius: 8px;
+    padding: 3rem;
+}
+
+.profile-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid #00CED1;
+    padding-bottom: 1.5rem;
+}
+
+.profile-header h2 {
+    font-size: 2rem;
+    color: #00CED1;
+    margin: 0;
+}
+
+.profile-header .game-type {
+    background-color: #00CED1;
+    color: #000;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.profile-info {
+    margin-bottom: 2rem;
+}
+
+.info-section {
+    margin-bottom: 2.5rem;
+}
+
+.info-section h3 {
+    font-size: 1.3rem;
+    color: #00CED1;
+    margin-bottom: 1.5rem;
+    border-left: 4px solid #00CED1;
+    padding-left: 1rem;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid #00CED1;
+    opacity: 0.9;
+}
+
+.info-row:last-child {
+    border-bottom: none;
+}
+
+.label {
+    font-weight: 600;
+    color: #00CED1;
+}
+
+.value {
+    color: #00CED1;
+    text-align: right;
+}
+
+.status {
+    padding: 0.3rem 0.8rem;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.status.active {
+    background-color: rgba(0, 206, 209, 0.2);
+    color: #00CED1;
+}
+
+.game-preferences {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.game-preferences li {
+    color: #00CED1;
+    padding: 0.5rem;
+    background-color: #000;
+    border-left: 3px solid #00CED1;
+    padding-left: 1rem;
+}
+
+.social-links-section {
+    margin: 2rem 0;
+    padding: 1.5rem 0;
+    border-top: 2px solid #00CED1;
+    border-bottom: 2px solid #00CED1;
+}
+
+.social-links-section h3 {
+    font-size: 1.1rem;
+    color: #00CED1;
+    margin-bottom: 1rem;
+    border-left: none;
+    padding-left: 0;
+}
+
+.social-links-inline {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.social-link-inline {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    border: 2px solid;
+}
+
+.social-link-inline.steam {
+    color: #1b2838;
+    border-color: #1b2838;
+    background-color: #fff;
+}
+
+.social-link-inline.steam:hover {
+    background-color: #1b2838;
+    color: #fff;
+    box-shadow: 0 0 15px rgba(27, 40, 56, 0.5);
+}
+
+.social-link-inline.discord {
+    color: #5865f2;
+    border-color: #5865f2;
+    background-color: transparent;
+}
+
+.social-link-inline.discord:hover {
+    background-color: #5865f2;
+    color: #fff;
+    box-shadow: 0 0 15px rgba(88, 101, 242, 0.5);
+}
+
+.social-link-inline.gmail {
+    color: #ea4335;
+    border-color: #ea4335;
+    background-color: transparent;
+}
+
+.social-link-inline.gmail:hover {
+    background-color: #ea4335;
+    color: #fff;
+    box-shadow: 0 0 15px rgba(234, 67, 53, 0.5);
+}
+
+.social-link-inline.hoyolab {
+    color: #00CED1;
+    border-color: #00CED1;
+    background-color: transparent;
+}
+
+.social-link-inline.hoyolab:hover {
+    background-color: #00CED1;
+    color: #000;
+    box-shadow: 0 0 15px rgba(0, 206, 209, 0.5);
+}
+
+.profile-action {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.info-text {
+    color: #00CED1;
+    font-size: 1.05rem;
+    margin: 0;
+}
+
+.back-link {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 2px solid #00CED1;
+}
+
+.back-link a {
+    color: #00CED1;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    font-size: 1.05rem;
+}
+
+.back-link a:hover {
+    color: #ffffff;
+    text-shadow: 0 0 10px #00CED1;
+}
+
+.btn-small {
+    padding: 0.6rem 1.5rem !important;
+    font-size: 0.9rem !important;
+    margin-top: 1rem;
+}
+
+/* ==================== Game Profile Pages ==================== */
+.hobbies-intro {
+    padding: 80px 0;
+    background-color: #000;
+}
+
+.hobbies-intro h2 {
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    text-align: center;
+    color: #00CED1;
+}
+
+.hobbies-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.hobby-card {
+    background-color: #1a1a1a;
+    border: 2px solid #00CED1;
+    padding: 2rem;
+    border-radius: 8px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.hobby-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px rgba(0, 206, 209, 0.5);
+}
+
+.hobby-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hobby-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    color: #00CED1;
+}
+
+.hobby-card p {
+    color: #00CED1;
+    opacity: 0.9;
+    line-height: 1.6;
+}
+
+/* ==================== Games Section ==================== */
+.games-section {
+    padding: 80px 0;
+    background-color: #1a1a1a;
+}
+
+.games-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    text-align: center;
+    color: #00CED1;
+}
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2.5rem;
+}
+
+.game-card {
+    background-color: #000;
+    border: 2px solid #00CED1;
+    padding: 2rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 30px rgba(0, 206, 209, 0.6);
+}
+
+.game-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    margin-bottom: 1.5rem;
+    gap: 1rem;
+    border-bottom: 2px solid #00CED1;
+    padding-bottom: 1rem;
+}
+
+.game-header h3 {
+    font-size: 1.3rem;
+    color: #00CED1;
+    flex: 1;
+}
+
+.game-type {
+    background-color: #00CED1;
+    color: #000;
+    padding: 0.4rem 0.8rem;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.game-description {
+    color: #00CED1;
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+    opacity: 0.95;
+}
+
+.game-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+}
+
+.detail {
+    background-color: #1a1a1a;
+    border: 1px solid #00CED1;
+    color: #00CED1;
+    padding: 0.4rem 0.8rem;
+    border-radius: 5px;
+    font-size: 0.85rem;
+}
+
+/* ==================== Gaming Preferences ==================== */
+.gaming-preferences {
+    padding: 80px 0;
+    background-color: #000;
+}
+
+.gaming-preferences h2 {
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    text-align: center;
+    color: #00CED1;
+}
+
+.preferences-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.preference-item {
+    background-color: #1a1a1a;
+    border-left: 4px solid #00CED1;
+    padding: 2rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.preference-item:hover {
+    box-shadow: 0 0 20px rgba(0, 206, 209, 0.4);
+}
+
+.preference-item h3 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: #00CED1;
+}
+
+.preference-item p {
+    color: #00CED1;
+    opacity: 0.9;
+    line-height: 1.6;
+}
+
+/* ==================== Fun Stats ==================== */
+.fun-stats {
+    padding: 80px 0;
+    background-color: #1a1a1a;
+}
+
+.fun-stats h2 {
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    text-align: center;
+    color: #00CED1;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+}
+
+.stat-card {
+    background-color: #000;
+    border: 2px solid #00CED1;
+    padding: 2rem;
+    border-radius: 8px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    box-shadow: 0 0 25px rgba(0, 206, 209, 0.5);
+    transform: translateY(-5px);
+}
+
+.stat-card h3 {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    color: #00CED1;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.stat-number {
+    font-size: 3rem;
+    color: #00CED1;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.stat-card p:last-child {
+    color: #00CED1;
+    opacity: 0.8;
+    font-size: 0.95rem;
+}
+
+/* ==================== Responsive Design - Hobbies ==================== */
+@media (max-width: 768px) {
+    .games-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .game-header {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .game-type {
+        font-size: 0.75rem;
+    }
+
+    .games-section h2,
+    .gaming-preferences h2,
+    .fun-stats h2,
+    .hobbies-intro h2 {
+        font-size: 1.8rem;
+    }
+
+    .profile-container {
+        padding: 1.5rem;
+    }
+
+    .profile-header {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+
+    .profile-header h2 {
+        font-size: 1.5rem;
+    }
+
+    .profile-header .game-type {
+        width: 100%;
+        text-align: center;
+    }
+
+    .social-links-inline {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .social-link-inline {
+        width: 100%;
+        text-align: center;
+    }
+
+    .game-preferences {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .game-details {
+        flex-direction: column;
+    }
+
+    .detail {
+        width: 100%;
+    }
+
+    .stat-number {
+        font-size: 2.5rem;
+    }
+
+    .hobbies-list {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-container {
+        padding: 1rem;
+        background-color: #1a1a1a;
+    }
+
+    .profile-header h2 {
+        font-size: 1.2rem;
+    }
+
+    .info-section h3 {
+        font-size: 1.1rem;
+    }
+
+    .info-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.3rem;
+    }
+
+    .value {
+        text-align: left;
+    }
+
+    .social-link-inline {
+        padding: 0.5rem 1rem;
+        font-size: 0.85rem;
+    }
+
+    .btn-small {
+        width: 100%;
+    }
+}
+
+/* ==================== Responsive Design ==================== */
+@media (max-width: 968px) {
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-content {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-menu {
+        gap: 1rem;
+        font-size: 0.9rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero h2 {
+        font-size: 1.5rem;
+    }
+
+    .page-title h1 {
+        font-size: 2rem;
+    }
+
+    .nav-menu {
+        gap: 0.8rem;
+        font-size: 0.85rem;
+    }
+
+    .skills {
+        grid-template-columns: 1fr;
+    }
+
+    .social-links {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .social-link {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .proficiency-item {
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+    }
+
+    .timeline-item {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-list {
+        grid-template-columns: 1fr;
+    }
+
+    .info-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .plans-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .btn {
+        padding: 0.8rem 2rem;
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .page-title h1 {
+        font-size: 1.5rem;
+    }
+
+    .page-title p {
+        font-size: 0.95rem;
+    }
+
+    .cv h2,
+    .social h2,
+    .about h2,
+    .projects h2,
+    .contact h2,
+    .cv-download h2 {
+        font-size: 1.5rem;
+    }
+
+    .nav-menu {
+        gap: 0.5rem;
+        font-size: 0.75rem;
+    }
+
+    .nav-brand {
+        font-size: 1.2rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .btn {
+        width: 100%;
+        padding: 0.8rem 1.5rem;
+    }
+
+    .project-header {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .project-status {
+        font-size: 0.7rem;
+    }
+
+    .timeline-item {
+        padding-left: 1rem;
+    }
+
+    .timeline-date {
+        font-size: 1rem;
+    }
+
+    .proficiency-item {
+        grid-template-columns: 1fr;
+        gap: 0.3rem;
+    }
+
+    .skill-name,
+    .level {
+        font-size: 0.9rem;
+    }
+
+    .contact-form {
+        padding: 1.5rem;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        padding: 0.6rem;
+        font-size: 0.95rem;
+    }
+}
